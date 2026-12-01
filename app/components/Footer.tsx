@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { TELEGRAM_URL, TelegramIcon } from "./telegram";
 
 const quickLinks = [
   { label: "About", href: "/#about" },
@@ -6,6 +7,7 @@ const quickLinks = [
   { label: "Programs", href: "/programs" },
   { label: "Team", href: "/#team" },
   { label: "Testimonials", href: "/testimonials" },
+  { label: "Blog", href: TELEGRAM_URL },
   { label: "Contact", href: "/#contact" },
 ];
 
@@ -62,6 +64,17 @@ export default function Footer() {
                   info@hodawellnessgroup.com
                 </a>
               </li>
+              <li>
+                <a
+                  href={TELEGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#8AA194] transition-colors duration-200 flex items-center gap-2"
+                >
+                  <TelegramIcon className="w-4 h-4 text-[#5B7461]" />
+                  Telegram: HODA Circle
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -75,6 +88,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
+                    {...(link.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                     className="hover:text-[#8AA194] transition-colors duration-200"
                   >
                     {link.label}

@@ -3,12 +3,14 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { TELEGRAM_URL } from "./telegram";
 
 const navLinks = [
   { label: "Our Approach", href: "/#pillars" },
   { label: "Programs", href: "/programs" },
   { label: "Team", href: "/#team" },
   { label: "Testimonials", href: "/testimonials" },
+  { label: "Blog", href: TELEGRAM_URL },
   { label: "Contact", href: "/#contact" },
 ];
 
@@ -21,7 +23,16 @@ function NavLink({
   className: string;
   onClick?: () => void;
 }) {
+  const isExternal = link.href.startsWith("http");
   const isHash = link.href.includes("#");
+
+  if (isExternal) {
+    return (
+      <a href={link.href} target="_blank" rel="noopener noreferrer" className={className} onClick={onClick}>
+        {link.label}
+      </a>
+    );
+  }
 
   if (isHash) {
     return (
