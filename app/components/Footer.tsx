@@ -2,7 +2,6 @@ import Image from "next/image";
 import { TELEGRAM_URL, TelegramIcon } from "./telegram";
 
 const quickLinks = [
-  { label: "About", href: "/#about" },
   { label: "Our Approach", href: "/#pillars" },
   { label: "Programs", href: "/programs" },
   { label: "Team", href: "/#team" },
@@ -11,11 +10,20 @@ const quickLinks = [
   { label: "Contact", href: "/#contact" },
 ];
 
+const serviceLinks = [
+  { label: "Metabolic Health & CGM", href: "/metabolic-health" },
+  { label: "Health Assessment", href: "/health-assessment" },
+  { label: "GLP-1 Support", href: "/glp1-support" },
+  { label: "Menopause Wellness", href: "/menopause-wellness" },
+  { label: "Stress & Nervous System", href: "/stress-nervous-system" },
+  { label: "HODA 6 Weeks Intensive", href: "/programs#6-week-optimization" },
+];
+
 export default function Footer() {
   return (
     <footer className="bg-[#2E2A26] text-white/70">
       <div className="max-w-7xl mx-auto px-6 lg:px-10 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div>
             <Image
@@ -75,6 +83,22 @@ export default function Footer() {
                   Telegram: HODA Circle
                 </a>
               </li>
+            </ul>
+          </div>
+
+          {/* Services */}
+          <div>
+            <h3 className="text-white text-sm font-semibold tracking-widest uppercase mb-5">
+              Services in Plano, TX
+            </h3>
+            <ul className="space-y-2 text-sm">
+              {serviceLinks.map((link) => (
+                <li key={link.href}>
+                  <a href={link.href} className="hover:text-[#8AA194] transition-colors duration-200">
+                    {link.label}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
 

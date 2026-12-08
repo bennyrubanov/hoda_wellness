@@ -12,7 +12,7 @@ export default function Hero() {
       <div className="absolute inset-0">
         <Image
           src="/images/HodaHero.png"
-          alt="Person standing on a mountain peak surrounded by misty golden light"
+          alt="Two hikers looking out over a glacier lake and snowy mountains"
           fill
           sizes="100vw"
           className="object-cover object-center brightness-110"

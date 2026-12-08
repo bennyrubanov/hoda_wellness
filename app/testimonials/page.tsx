@@ -5,9 +5,10 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
-  title: "Testimonials · HODA Wellness Group",
+  title: "Client Reviews & Testimonials",
   description:
-    "Real client reviews for HODA Wellness Group — see what our clients are saying about their experience with our Health Optimization and Durable Aging Care Team.",
+    "Real client reviews for HODA Wellness Group in Plano, TX — what clients say about our Health Optimization and Durable Aging care team.",
+  alternates: { canonical: "/testimonials" },
 };
 
 const testimonials = [

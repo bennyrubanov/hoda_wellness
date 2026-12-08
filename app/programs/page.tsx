@@ -5,9 +5,10 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
-  title: "Programs · HODA Wellness Group",
+  title: "Health Optimization Programs in Plano, TX",
   description:
-    "Explore HODA Wellness Group's personalized programs — from our HODA 6 Weeks Intensive to VIP Coaching, Workshops, and Corporate Wellness.",
+    "Explore HODA's personalized programs in Plano, TX: the HODA Foundation assessment, the HODA 6 Weeks Intensive, ongoing membership, workshops and corporate wellness. Serving Plano, Frisco and North Dallas.",
+  alternates: { canonical: "/programs" },
 };
 
 const timeline = [
@@ -160,7 +161,7 @@ export default function ProgramsPage() {
           <div className="absolute inset-0">
             <Image
               src="/images/IMG_2152-1.jpeg"
-              alt="Beach landscape"
+              alt="Wide sandy beach under a bright sky with scattered clouds"
               fill
               className="object-cover object-center"
               priority
